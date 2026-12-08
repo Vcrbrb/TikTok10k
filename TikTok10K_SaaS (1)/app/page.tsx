@@ -1,0 +1,19 @@
+import Link from "next/link";
+export default function Home() {
+  return <main>
+    <div className="wrap">
+      <nav className="nav"><Link className="brand" href="/">TikTok<span>10K</span></Link><div className="navlinks"><a href="#fonctionnalites">Fonctionnalités</a><a href="#prix">Tarif</a><Link className="btn secondary" href="/login">Connexion</Link></div></nav>
+      <section className="hero"><div className="pill">✦ TON COACH DE CROISSANCE TIKTOK</div><h1>Transforme tes idées en <span className="gradient">vidéos qui attirent</span>.</h1><p className="lead">Un plan d'action personnalisé sur 30 jours pour publier avec méthode, tester tes formats et faire grandir ta communauté TikTok.</p><div className="actions"><Link className="btn" href="/signup">Commencer pour 1 € →</Link><a className="btn secondary" href="#fonctionnalites">Découvrir la plateforme</a></div><p className="fine">1 € pour les 7 premiers jours, puis 20 €/mois. Renouvellement automatique, résiliable à tout moment.</p></section>
+      <section className="section" id="fonctionnalites"><h2>Tout ce qu'il faut pour progresser</h2><p className="sub">Des outils concrets pour passer de « je ne sais pas quoi publier » à une routine de création régulière.</p><div className="grid">
+        <article className="feature"><div className="emoji">🧠</div><h3>Stratégie personnalisée</h3><p>Définis ta niche, ton audience et ton niveau. Reçois un plan adapté à ton compte et à ton temps disponible.</p></article>
+        <article className="feature"><div className="emoji">🎬</div><h3>Scripts et accroches IA</h3><p>Génère des idées, des accroches et des scripts vidéo structurés pour capter l'attention dès les premières secondes.</p></article>
+        <article className="feature"><div className="emoji">📅</div><h3>Calendrier 30 jours</h3><p>Un programme quotidien avec des formats à tester, des actions de communauté et des bilans réguliers.</p></article>
+        <article className="feature"><div className="emoji">📈</div><h3>Suivi de progression</h3><p>Note tes abonnés, vues et interactions pour repérer les contenus qui fonctionnent le mieux.</p></article>
+        <article className="feature"><div className="emoji">#️⃣</div><h3>Hashtags pertinents</h3><p>Obtiens des pistes de mots-clés et hashtags cohérents avec ton sujet, sans promesse de portée artificielle.</p></article>
+        <article className="feature"><div className="emoji">⚡</div><h3>Conseils actionnables</h3><p>Des recommandations pour améliorer le rythme, la clarté, le montage et l'appel à l'action de tes vidéos.</p></article>
+      </div></section>
+      <section className="section" id="prix"><h2>Teste TikTok10K</h2><p className="sub">Un tarif de lancement simple, annoncé clairement avant le paiement.</p><div className="price"><div className="pill">OFFRE DE LANCEMENT</div><p><strong>1 €</strong> <span className="muted">/ 7 premiers jours</span></p><p className="muted">Puis 20 €/mois, facturés automatiquement à partir du 8e jour.</p><ul><li>Programme de progression sur 30 jours</li><li>Générateur de scripts et d'idées IA</li><li>Tableau de bord personnel</li><li>Résiliation à tout moment</li></ul><Link className="btn" href="/signup">Créer mon compte →</Link><p className="fine">Aucun nombre d'abonnés n'est garanti. Les résultats dépendent notamment du contenu, de la régularité et de l'audience.</p></div></section>
+      <footer className="footer">© {new Date().getFullYear()} TikTok10K. Service indépendant, non affilié à TikTok. TikTok est une marque de ByteDance. Les résultats ne sont pas garantis. <br/>Prévoir des pages Mentions légales, CGV, Politique de confidentialité et Politique de cookies avant toute commercialisation.</footer>
+    </div>
+  </main>;
+}
